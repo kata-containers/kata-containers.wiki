@@ -1,13 +1,23 @@
 # Kata 2.0 Release Planning
 
-**One release per three weeks**
-
-| Release | Target Date | Contents | Comments |
+| Release | Target Date | Released Features | Comments |
 |:-:|:-:|:-:|:-:|
-|alpha1|June 5|rust-agent + ttrpc|repository consolidation half done|
+|alpha1|June 5|rust-agent + ttrpc||
 |alpha2|June 26|repository consolidation + ci||
-|alpha3|July 17|close rust-agent feature gaps + image pulling inside sandbox (optional feature) + packaging release pipeline ||
-|alpha4|August 7|observability/events/debuggability||
-|beta1|August 28|Better IO stream handling + feature freeze + agent proto freeze||
-|beta2|September 18|bugfix||
-|2.0|October 9|official release|Berlin Summit on Oct 19-23, 2020|
+|alpha3|July 17|kata metrics||
+|beta1|September 4| |feature freeze + agent proto freeze|
+|beta2|September 25||bugfix|
+|2.0|October 16||Berlin Summit on Oct 19-23, 2020|
+
+
+## Project Issue Kanban
+* https://github.com/kata-containers/kata-containers/projects/2
+
+## Planned features
+* [rust-agent cgroupv2 support](https://github.com/kata-containers/kata-containers/issues/146)
+* [rust-agent should support GetOOMEvent](https://github.com/kata-containers/kata-containers/issues/357)
+* [rust-agent: guest hook support](https://github.com/kata-containers/kata-containers/issues/475)
+
+## Postponed features
+* [Image pulling inside sandbox](https://github.com/kata-containers/kata-containers/issues/149)
+* [Better IO stream handling](https://github.com/kata-containers/kata-containers/issues/151)
