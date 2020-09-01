@@ -5,8 +5,8 @@
 |alpha1|June 5|rust-agent + ttrpc||
 |alpha2|June 26|repository consolidation + ci||
 |alpha3|July 17|kata metrics||
-|beta1|September 4| |feature freeze + agent proto freeze|
-|beta2|September 25||bugfix|
+|beta1|September 11| |feature freeze + agent proto freeze|
+|beta2|October 2||bugfix|
 |2.0|October 16||Virtual Open Infrastructure Summit on Oct 19-23, 2020|
 
 
