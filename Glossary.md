@@ -34,6 +34,11 @@ farm.
 
 ## C
 
+### CC
+
+[Confidential Computing](#confidential-computing) or
+[Confidential Containers](#confidential-containers).
+
 ### CH (or CLH)
 
 Cloud Hypervisor.
@@ -41,6 +46,26 @@ Cloud Hypervisor.
 See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+### Confidential Computing
+
+Protection of data in use by performing computation in a
+hardware-based Trusted Execution Environment (TEE).
+
+Also referred to as Trusted Computing (TC).
+
+See [Confidentail Containers](#confidential-containers).
+
+### Confidential Containers
+
+Open source project working to enable cloud native confidential
+computing by leveraging Trusted Execution Environments to protect
+containers and data.
+
+See:
+
+- https://github.com/confidential-containers
+
 
 ### Container Security Solutions
 
@@ -181,6 +206,19 @@ See:
 - https://github.com/kata-containers/tests/tree/main/cmd/log-parser
 
 ## T
+
+### Thread model
+
+Identifying potential threats, their boundaries, and mitigations for
+all parts of a system. The traditional Kata Containers threat model
+treats the host as trusted and the guest as untrusted whereas
+[Confidential Containers](#confidential-containers) inverts this
+model:
+
+| Thread model | Host trusted? | Guest trusted? |
+|--------------|---------------|----------------|
+| [standard](https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md) | yes | no |
+| [CC](#confidential-containers) | no | yes |
 
 ## U
 
