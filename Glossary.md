@@ -1,0 +1,211 @@
+# Glossary
+
+<table style="width:100%">
+<tr style="width:100%">
+<td style="width:100%">
+
+[A](#a), [B](#b), [C](#c), [D](#d), [E](#e), [F](#f), [G](#g),
+[H](#h), [I](#i), [J](#j), [K](#k), [L](#l), [M](#m), [N](#n),
+[O](#o), [P](#p), [Q](#q), [R](#r), [S](#s), [T](#t), [U](#u),
+[V](#v), [W](#w), [X](#x), [Y](#y), [Z](#z)
+
+</td>
+</tr>
+</table>
+
+## A
+
+### ACRN
+
+ACRN hypervisor.
+
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+### Auto Scaling
+
+A method used in cloud computing, whereby the amount of computational
+resources in a server farm, typically measured in terms of the number
+of active servers, which vary automatically based on the load on the
+farm.
+
+## B
+
+## C
+
+### CH (or CLH)
+
+Cloud Hypervisor.
+
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+### Container Security Solutions
+
+The process of implementing security tools and policies that will give
+you the assurance that everything in your container is running as
+intended, and only as intended.
+
+### Container Software
+
+A standard unit of software that packages up code and all its
+dependencies so the application runs quickly and reliably from one
+computing environment to another.
+
+### Container Runtime Interface
+
+A plugin interface which enables Kubelet to use a wide variety of
+container runtimes, without the need to recompile.
+
+### Container Virtualization
+
+A container is a virtual runtime environment that runs on top of a
+single operating system (OS) kernel and emulates an operating system
+rather than the underlying hardware.
+
+## D
+
+## E
+
+## F
+
+### Firecracker
+
+Firecracker hypervisor.
+
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+## G
+
+## H
+
+### Hypervisor
+
+Program that creates and manages VM's.
+
+> **Examples:** [ACRN](#acrn), [CH](#ch), [Firecracker](#firecracker),
+> [QEMU](#qemu).
+
+## I
+
+### Infrastructure Architecture
+
+A structured and modern approach for supporting an organization and
+facilitating innovation within an enterprise.
+
+## J
+
+## K
+
+### Kata Containers
+
+Kata Containers is an open source project delivering increased
+container security and Workload isolation through an implementation of
+lightweight virtual machines.
+
+### Kata Containers runtime
+
+The program that creates a Kata Containers container. For Kata 2.x
+onwards, this program is called [`containerd-shim-kata-v2`](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/cmd/containerd-shim-kata-v2). This binary is loaded by a shim v2 compatible container manager such as Containerd.
+
+Note to be confused with the `kata-runtime` binary, which is the Kata
+Containers utility program.
+
+> **Note:** In Kata Containers 1.x, the `kata-runtime` binary was the
+> combined runtime and utility program.
+
+## L
+
+## M
+
+## N
+
+## O
+
+## P
+
+### Pod Containers
+
+A Group of one or more containers , with shared storage/network, and a
+specification for how to run the containers.
+
+### Private Cloud
+
+A computing model that offers a proprietary environment dedicated to a
+single business entity.
+
+### Public Cloud
+
+Computing services offered by third-party providers over the public
+Internet, making them available to anyone who wants to use or purchase
+them.
+
+## Q
+
+### QEMU
+
+QEMU hypervisor.
+
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+## R
+
+### Runtime
+
+The program run by a container manager such as Docker or Containerd
+that is responsible for creating the container environment.
+
+See: Kata Containers runtime
+
+## S
+
+### Serverless Containers
+
+An architecture in which code is executed on-demand. Serverless
+workloads are typically in the cloud, but on-premises serverless
+platforms exist, too.
+
+### Structured logging
+
+Logging methodology using key/value pairs to enrich logs and make them
+queryable.
+
+See:
+
+- https://github.com/kata-containers/tests/tree/main/cmd/log-parser
+
+## T
+
+## U
+
+## V
+
+### VM
+
+Virtual Machine created by a [hypervisor](#hypervisor).
+
+### Virtual Machine Monitor
+
+Computer software, firmware or hardware that creates and runs virtual
+machines.
+
+### Virtual Machine Software
+
+A software program or operating system that not only exhibits the
+behaviour of a separate computer, but is also capable of performing
+tasks such as running applications and programs like a separate
+computer.
+
+## W
+
+## X
+
+## Y
+
+## Z
