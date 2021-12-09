@@ -232,7 +232,9 @@ model:
 
 ### VM
 
-Virtual Machine created by a [hypervisor](#hypervisor).
+A Virtual Machine created by a [hypervisor](#hypervisor) that gives
+processes inside it the impression they are running on a real system
+(real hardware).
 
 ### Virtual Machine Monitor
 
