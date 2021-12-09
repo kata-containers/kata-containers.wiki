@@ -75,7 +75,7 @@ use of the `cgroups(7)` and `namespaces(7)` features of the Linux kernel. A
 container may also include additional security layers provided by the
 Linux kernel such as:
 
-- `secccomp` (for system call filtering)
+- `seccomp` (for system call filtering)
 - An LSM (Linux Security Module) to provide MAC (Mandatory Access Control):
   - SELinux
   - Apparmor
