@@ -67,6 +67,19 @@ See:
 - https://github.com/confidential-containers
 
 
+### Container
+
+A "traditional" Linux container is a software defined and software enforced
+environment to provide isolation from the host environment. It makes
+use of the `cgroups(7)` and `namespaces(7)` features of the Linux kernel. A
+container may also include additional security layers provided by the
+Linux kernel such as:
+
+- `secccomp` (for system call filtering)
+- An LSM (Linux Security Module) to provide MAC (Mandatory Access Control):
+  - SELinux
+  - Apparmor
+
 ### Container Security Solutions
 
 The process of implementing security tools and policies that will give
