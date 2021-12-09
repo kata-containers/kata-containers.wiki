@@ -147,6 +147,12 @@ Containers utility program.
 
 ## M
 
+### Memory density
+
+An indication of how many containers can be run on a particular host.
+More is better since it indicates each container consumes a smaller
+amount of memory, allowing more containers to be run.
+
 ## N
 
 ## O
