@@ -254,6 +254,10 @@ model:
 | [standard](https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md) | yes | no |
 | [CC](#confidential-containers) | no | yes |
 
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md
+
 ## U
 
 ## V
