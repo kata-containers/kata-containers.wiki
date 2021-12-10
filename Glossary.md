@@ -54,7 +54,7 @@ hardware-based Trusted Execution Environment (TEE).
 
 Also referred to as Trusted Computing (TC).
 
-See [Confidentail Containers](#confidential-containers).
+See [Confidential Containers](#confidential-containers).
 
 ### Confidential Containers
 
@@ -78,7 +78,7 @@ Linux kernel such as:
 - `seccomp` (for system call filtering)
 - An LSM (Linux Security Module) to provide MAC (Mandatory Access Control):
   - SELinux
-  - Apparmor
+  - AppArmor
 
 ### Container Security Solutions
 
@@ -170,6 +170,21 @@ amount of memory, allowing more containers to be run.
 
 ## O
 
+### OCI bundle
+
+An [OCI](#oci) [bundle](https://github.com/opencontainers/runtime-spec/blob/main/bundle.md)
+is an archive normally created by a container manager (such as
+containerd). It specifies all the information required by an OCI
+runtime (such as Kata Containers) to create an [OCI container](#oci-container).
+
+### OCI container
+
+The OCI ([Open Containers Initiative](https://opencontainers.org))
+defines a set of container related standards including the
+[OCI runtime specification](https://github.com/opencontainers/runtime-spec/blob/main/spec.md)
+
+Kata Containers adheres to this standard when creating a container.
+
 ## P
 
 ### Pod Containers
@@ -217,8 +232,8 @@ platforms exist, too.
 
 ### Structured logging
 
-Logging methodology using key/value pairs to enrich logs and make them
-queryable.
+Logging methodology using key/value pairs to enrich logs and make it
+possible to query them.
 
 See:
 
