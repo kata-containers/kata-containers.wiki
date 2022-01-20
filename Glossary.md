@@ -266,6 +266,13 @@ Program that creates and manages VM's.
 > **Examples:** [ACRN](#acrn), [CH](#ch), [Firecracker](#firecracker),
 > [QEMU](#qemu).
 
+
+### Hybrid VSOCK
+
+It is a [VSOCK](#VSOCK) implementation where the host side of the VSOCK it is a Unix socket. The host 
+does not need any VSOCK support. 
+
+
 ## I
 
 ### Image
@@ -679,6 +686,10 @@ processes inside it the impression they are running on a real system
 
 The Vulnerability Disclosure Process.
 See the [Vulnerability Management Process](https://github.com/kata-containers/community/blob/main/VMT/VMT.md).
+
+### VSOCK
+
+It is a type of socket that allows communication between virtual machines and the host they are running on without need of network.
 
 ### VT-x
 
