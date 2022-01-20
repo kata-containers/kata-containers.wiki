@@ -116,6 +116,20 @@ Linux kernel such as:
   - SELinux
   - AppArmor
 
+### containerd
+
+[containerd](https://github.com/containerd/containerd) is a
+[container manager](#container-manager) that can be used with Kata 1.x and Kata 2.x.
+
+### Container Manager
+
+A program that is designed to manage -- but not create -- containers.
+Common examples are Docker and [containerd](#containerd).
+
+The Kata [runtime](#runtime) is loaded or run by the container
+manager, which then makes requests to the runtime to manipulate
+containers created by Kata.
+
 ### Container Security Solutions
 
 The process of implementing security tools and policies that will give
@@ -305,10 +319,10 @@ See also [herders](#herders).
 
 ### Runtime
 
-The program run by a container manager such as Docker or Containerd
-that is responsible for creating the container environment.
+The program run by a [container manager](#container-manager) that is
+responsible for creating the container environment.
 
-See: Kata Containers runtime
+See: [Kata Containers runtime](#kata-containers-runtime).
 
 ## S
 
@@ -370,6 +384,15 @@ document.
 ### Vendoring
 
 See the [vendoring document](https://github.com/kata-containers/community/blob/main/VENDORING.md).
+
+### Versions database
+
+One of two YAML files that the project uses to track dependencies:
+
+- The main [versions database](https://github.com/kata-containers/kata-containers/blob/main/versions.yaml).
+- The [test specific versions database](https://github.com/kata-containers/tests/blob/main/versions.yaml).
+
+These files are used by the CI to ensure a reproducible test and build environment.
 
 ### VM
 
