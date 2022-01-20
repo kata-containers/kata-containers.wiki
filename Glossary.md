@@ -128,6 +128,27 @@ See:
 
 ## G
 
+### Guest
+
+The
+[environment](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#environments)
+created inside the [VM](#vm). Distinct from the host environment.
+
+See also:
+
+- [guest image](#guest-image)
+- [guest kernel](#guest-kernel)
+
+### Guest image
+
+The
+[image](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/guest-assets.md#guest-image)
+used to boot the [VM](#vm).
+
+### Guest kernel
+
+The [kernel](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/guest-assets.md#guest-kernel) used to boot the [VM](#vm).
+
 ## H
 
 ### Hypervisor
@@ -232,6 +253,10 @@ See:
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
 
 ## R
+
+### rootfs
+
+The [Root filesystem](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/background.md#root-filesystem) used to boot the [VM](#vm).
 
 ### Runtime
 
