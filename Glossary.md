@@ -584,6 +584,10 @@ See:
 
 > TODO
 
+### TC
+
+Traffic control, is a set mechanisms to manage packets. Kata uses tc filter rules to redirect traffic from the container  network interface to a tap interface connected to the VM.
+
 ### TDX
 
 [Intel Trust Domain Extensions (TDX)](https://software.intel.com/content/www/us/en/develop/articles/intel-trust-domain-extensions.html)
