@@ -190,16 +190,25 @@ refers to running a [container manager](#container-manager)
 such as Docker _inside_ a [Kata Container](#kata-container).
 
 > **Note:**
-
+>
 > With the advent of Kata 2.x, the name is technically incorrect since
 > it is not currently possible to run Kata with Docker. See
-> https://github.com/kata-containers/kata-containers/issues/722 for
-> further details.
+> [Docker](#docker) for further details.
 
 ### DNM
 
 [DNM or `do-not-merge`](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md#github-labels-and-keywords-that-block-prs)
 is the name of the label added to a PR to stop it from being merged.
+
+### Docker
+
+[Container manager](#container-manager) that was compatible with Kata
+1.x but which is not compatible with Kata 2.x since Docker does not support the
+[shim v2](#shim-v2) architecture.
+
+See the issue below for further details:
+
+- https://github.com/kata-containers/kata-containers/issues/722
 
 ## E
 
