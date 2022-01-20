@@ -133,8 +133,9 @@ Linux kernel such as:
 
 ### `containerd-shim-kata-v2`
 
-The name of the Kata 2.x [runtime](#runtime) that supports the [shim
-v2](#shim-v2) protocol.
+The name of the Kata 2.x [runtime](#runtime)
+[binary](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/cmd/containerd-shim-kata-v2)
+that supports the [shim v2](#shim-v2) protocol.
 
 ### Container Manager
 
@@ -323,9 +324,11 @@ lightweight virtual machines.
 ### Kata Containers runtime
 
 The program that creates a Kata Containers container. For Kata 2.x
-onwards, this program is called [`containerd-shim-kata-v2`](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/cmd/containerd-shim-kata-v2). This binary is loaded by a shim v2 compatible container manager such as Containerd.
+onwards, this program is called [`containerd-shim-kata-v2`](#containerd-shim-kata-v2).
 
-Note to be confused with the `kata-runtime` binary, which is the Kata
+This binary is run by a shim v2 compatible container manager such as containerd.
+
+Not to be confused with the `kata-runtime` binary, which is the Kata
 Containers utility program.
 
 > **Note:** In Kata Containers 1.x, the `kata-runtime` binary was the
@@ -359,6 +362,10 @@ is a daemon that is used to provide [metrics](#metrics) data about the
 system.
 
 See also [metrics](#metrics).
+
+### Kata runtime
+
+See [Kata Containers runtime].
 
 ### Kernel fragments
 
