@@ -42,6 +42,11 @@ farm.
 
 ## B
 
+### Bundle
+
+An [OCI](#oci)
+[bundle](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/background.md#oci-bundle).
+
 ## C
 
 ### CC
