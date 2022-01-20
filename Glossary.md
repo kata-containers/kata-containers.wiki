@@ -360,6 +360,13 @@ options](https://github.com/kata-containers/kata-containers/tree/main/tools/pack
 and tooling designed to make building [guest kernels](#guest-kernel)
 easier.
 
+### KVM
+
+[KVM](https://en.wikipedia.org/wiki/Kernel-based_Virtual_Machine) is
+the Linux kernel module that provides an API for the creation and
+manipulation of [VM](#vm)'s. It is used by most of the Kata
+[hypervisors](#hypervisor).
+
 ## L
 
 ## M
@@ -590,17 +597,6 @@ is a golang package that forms the core of the golang
 handling different hypervisors, hardware architectures, container
 standards and networking models behind a simple API.
 
-### VM
-
-A Virtual Machine created by a [hypervisor](#hypervisor) that gives
-processes inside it the impression they are running on a real system
-(real hardware).
-
-### VMT
-
-The Vulnerability Disclosure Process.
-See the [Vulnerability Management Process](https://github.com/kata-containers/community/blob/main/VMT/VMT.md).
-
 ### Virtual Machine Monitor
 
 Computer software, firmware or hardware that creates and runs virtual
@@ -612,6 +608,25 @@ A software program or operating system that not only exhibits the
 behaviour of a separate computer, but is also capable of performing
 tasks such as running applications and programs like a separate
 computer.
+
+### VM
+
+A Virtual Machine created by a [hypervisor](#hypervisor) that gives
+processes inside it the impression they are running on a real system
+(real hardware).
+
+### VMT
+
+The Vulnerability Disclosure Process.
+See the [Vulnerability Management Process](https://github.com/kata-containers/community/blob/main/VMT/VMT.md).
+
+### VT-x
+
+[VT-x](https://en.wikipedia.org/wiki/X86_virtualization#Intel-VT-x) is
+the set of Intel CPU features that allow the creation of [VM](#vm)'s.
+
+Linux uses VT-x on Intel systems via [KVM](#kvm) to isolate the VM
+from the host environment.
 
 ## W
 
