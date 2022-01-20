@@ -580,6 +580,10 @@ See:
 
 ## T
 
+### TAP
+
+> TODO
+
 ### TDX
 
 [Intel Trust Domain Extensions (TDX)](https://software.intel.com/content/www/us/en/develop/articles/intel-trust-domain-extensions.html)
