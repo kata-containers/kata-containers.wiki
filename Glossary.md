@@ -32,6 +32,12 @@ See:
 The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
 running inside the [VM](#vm) that manages the containers.
 
+### `agent-ctl` tool
+
+The agent control tool is a
+[command-line test and development tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/agent-ctl)
+used to interact with the [agent](#agent).
+
 ### Architecture
 
 See the
@@ -78,6 +84,10 @@ Cloud Hypervisor.
 See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+## CI
+
+The Kata [Continuous Integration system](http://jenkins.katacontainers.io).
 
 ### CLH
 
@@ -242,6 +252,11 @@ An indication of how many containers can be run on a particular host.
 More is better since it indicates each container consumes a smaller
 amount of memory, allowing more containers to be run.
 
+### Metrics
+
+See the [metrics](https://github.com/kata-containers/tests/tree/main/metrics)
+documentation.
+
 ## N
 
 ## O
@@ -337,6 +352,11 @@ An architecture in which code is executed on-demand. Serverless
 workloads are typically in the cloud, but on-premises serverless
 platforms exist, too.
 
+### Stable branch
+
+See the [stable branch](https://github.com/kata-containers/kata-containers/blob/main/docs/Stable-Branch-Strategy.md)
+document.
+
 ### Structured logging
 
 Logging methodology using key/value pairs to enrich logs and make it
@@ -347,6 +367,12 @@ See:
 - https://github.com/kata-containers/tests/tree/main/cmd/log-parser
 
 ## T
+
+### Tests
+
+The [repository](https://github.com/kata-containers/tests)
+used to store all tests apart from unit tests which are
+stored in the main repository.
 
 ### Thread model
 
@@ -370,6 +396,12 @@ See:
 See the [tracing
 document](https://github.com/kata-containers/kata-containers/blob/main/docs/tracing.md)
 for details of tracing Kata using OpenTelemetry.
+
+### Trace Forwarder
+
+A
+[tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/trace-forwarder)
+that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
 ### Threat model
 
