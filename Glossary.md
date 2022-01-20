@@ -434,6 +434,13 @@ better suited to [VM](#vm) based hypervisors compared to the original
 See the [stable branch](https://github.com/kata-containers/kata-containers/blob/main/docs/Stable-Branch-Strategy.md)
 document.
 
+### Static checker
+
+The [static check script](https://github.com/kata-containers/tests/tree/main/.ci#summary)
+performs a number of static analysis checks on the files modified by a
+PR. It is run by the [CI](#ci). If any checks fail, the PR cannot be
+merged.
+
 ### Structured logging
 
 Logging methodology using key/value pairs to enrich logs and make it
