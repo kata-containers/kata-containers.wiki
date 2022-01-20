@@ -168,7 +168,19 @@ A container is a virtual runtime environment that runs on top of a
 single operating system (OS) kernel and emulates an operating system
 rather than the underlying hardware.
 
+### Controlling the CI
+
+See this
+[document](https://github.com/kata-containers/community/wiki/Controlling-the-CI)
+for information on how to control the [CI](#ci).
+
 ## D
+
+### DAX
+
+[DAX](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#dax)
+is a Linux kernel feature used by Kata that allows page cache and VM
+subsystems to be bypassed for improved performance.
 
 ### DinD
 
@@ -182,6 +194,11 @@ such as Docker _inside_ a [Kata Container](#kata-container).
 > it is not currently possible to run Kata with Docker. See
 > https://github.com/kata-containers/kata-containers/issues/722 for
 > further details.
+
+## DNM
+
+[DNM or `do-not-merge`](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md#github-labels-and-keywords-that-block-prs)
+is the name of the label added to a PR to stop it from being merged.
 
 ## E
 
@@ -364,6 +381,10 @@ See:
 
 ## N
 
+### NVDIMM
+
+Non-Volatile Dual In-line Memory Module device. See [DAX](#dax).
+
 ## O
 
 ### OCI
@@ -399,6 +420,10 @@ used to build [guest images](#guest-image).
 A set of
 [scripts and configuration files](https://github.com/kata-containers/kata-containers/tree/main/tools/packaging)
 used to generate binary packages of Kata in various formats.
+
+### PMEM
+
+Persistent memory device. See [DAX](#dax).
 
 ### Pod
 
