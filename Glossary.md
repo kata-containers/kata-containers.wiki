@@ -645,6 +645,11 @@ is a golang package that forms the core of the golang
 handling different hypervisors, hardware architectures, container
 standards and networking models behind a simple API.
 
+### Virtiofs
+
+It is a shared file system protocol, it is used to allow the kata virtual machines access files on the host. It is a successor to
+[9pfs](#9pfs).
+
 ### Virtual Machine Monitor
 
 Computer software, firmware or hardware that creates and runs virtual
