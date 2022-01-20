@@ -582,7 +582,7 @@ The [repository](https://github.com/kata-containers/tests)
 used to store all tests apart from unit tests which are
 stored in the main repository.
 
-### Thread model
+### Threat model
 
 Identifying potential threats, their boundaries, and mitigations for
 all parts of a system. The traditional Kata Containers threat model
@@ -590,7 +590,7 @@ treats the host as trusted and the guest as untrusted whereas
 [Confidential Containers](#confidential-containers) inverts this
 model:
 
-| Thread model | Host trusted? | Guest trusted? |
+| Threat model | Host trusted? | Guest trusted? |
 |--------------|---------------|----------------|
 | [standard](https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md) | yes | no |
 | [CC](#confidential-containers) | no | yes |
@@ -610,12 +610,6 @@ for details of tracing Kata using OpenTelemetry.
 A
 [tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/trace-forwarder)
 that must be run to obtain [trace](#tracing) details from the [agent](#agent).
-
-### Threat model
-
-See the [threat
-model](https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md)
-document.
 
 ## U
 
