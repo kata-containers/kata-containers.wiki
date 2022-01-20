@@ -170,6 +170,19 @@ rather than the underlying hardware.
 
 ## D
 
+### DinD
+
+["Docker in Docker"](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-run-docker-with-kata.md)
+refers to running a [container manager](#container-manager)
+such as Docker _inside_ a [Kata Containers](#kata-containers).
+
+> **Note:**
+
+> With the advent of Kata 2.x, the name is technically incorrect since
+> it is not currently possible to run Kata with Docker. See
+> https://github.com/kata-containers/kata-containers/issues/722 for
+> further details.
+
 ## E
 
 ## F
