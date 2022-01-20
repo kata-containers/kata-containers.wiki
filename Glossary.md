@@ -616,8 +616,7 @@ for details of tracing Kata using OpenTelemetry.
 
 ### Trace Forwarder
 
-A
-[tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/trace-forwarder)
+A [tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/trace-forwarder)
 that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
 ## U
