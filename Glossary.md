@@ -272,6 +272,19 @@ facilitating innovation within an enterprise.
 
 ## K
 
+### Kata check
+
+The `kata-runtime check` command can by run by a user or
+administrator to determine if the environment is suitable to run
+[Kata Containers](#kata-containers). It can also be used to check for
+newer versions of [Kata Containers](#kata-containers).
+
+### Kata `env`
+
+The `kata-runtime env` command can by run by a user or
+administrator to provide details about the Kata environment the user is attempting to run
+[Kata Containers](#kata-containers) in.
+
 ### Kata Container
 
 The [VM](#vm) based [container](#container) environment created by the
