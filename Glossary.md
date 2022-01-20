@@ -659,6 +659,10 @@ is a golang package that forms the core of the golang
 handling different hypervisors, hardware architectures, container
 standards and networking models behind a simple API.
 
+### virtio
+
+It is a specification for a family of virtual devices. The purpose is that a guests can use efficient and standard devices with help of paravirtualization.
+
 ### Virtiofs
 
 It is a shared file system protocol, it is used to allow the kata virtual machines access files on the host. It is a successor to
