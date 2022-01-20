@@ -287,6 +287,8 @@ The
 is a daemon that is used to provide [metrics](#metrics) data about the
 system.
 
+See also [metrics](#metrics).
+
 ### Kernel fragments
 
 A set of [Linux kernel configuration
@@ -306,8 +308,12 @@ amount of memory, allowing more containers to be run.
 
 ### Metrics
 
-See the [metrics](https://github.com/kata-containers/tests/tree/main/metrics)
-documentation.
+Collecting statistics about Kata as part of the [CI](#ci).
+
+See:
+
+- The [metrics](https://github.com/kata-containers/tests/tree/main/metrics) documentation.
+- [Kata monitor](#kata-monitor).
 
 ## N
 
