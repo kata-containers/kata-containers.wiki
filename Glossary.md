@@ -174,7 +174,7 @@ rather than the underlying hardware.
 
 ["Docker in Docker"](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-run-docker-with-kata.md)
 refers to running a [container manager](#container-manager)
-such as Docker _inside_ a [Kata Containers](#kata-containers).
+such as Docker _inside_ a [Kata Container](#kata-container).
 
 > **Note:**
 
@@ -234,6 +234,35 @@ Program that creates and manages VM's.
 
 ## I
 
+### Image
+
+Refers to either:
+
+- The [container image](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/background.md#container-image)
+
+  The image requested by the user when running the [container manager](#container-manager)
+  (for example `busybox`, `ubuntu` or `nginx`).
+
+- The [guest image](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/guest-assets.md#guest-image)
+
+  This is the image based on a [rootfs](#rootfs) that is used by the
+  [runtime](#runtime) to create the [VM](#vm) that holds the [Kata Container](#kata-container).
+
+  Note that Kata works with two types of guest images:
+
+  - [rootfs](#rootfs) based images.
+
+    > **Note:**
+    >
+    > Confusingly, these are generally referred to as simply "images".
+
+  - [initrd](#initrd) based images.
+
+### initrd
+
+An initrd image is a initramfs based image containing a
+[rootfs](#rootfs).
+
 ### Infrastructure Architecture
 
 A structured and modern approach for supporting an organization and
@@ -242,6 +271,11 @@ facilitating innovation within an enterprise.
 ## J
 
 ## K
+
+### Kata Container
+
+The [VM](#vm) based [container](#container) environment created by the
+[Kata Containers](#kata-containers) [runtime](#runtime).
 
 ### Kata Containers
 
