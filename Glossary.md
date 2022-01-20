@@ -15,10 +15,9 @@
 
 ## A
 
-### Agent
+### AC
 
-The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
-running inside the [VM](#vm) that manages the containers.
+The [Architecture Committee](https://github.com/kata-containers/community/#architecture-committee).
 
 ### ACRN
 
@@ -28,10 +27,28 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
 
+### Agent
+
+The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
+running inside the [VM](#vm) that manages the containers.
+
 ### Architecture
 
 See the
 [Kata Containers architecture document](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md).
+
+### Areas of Interest
+
+The
+[document](https://github.com/kata-containers/community/wiki/Areas-of-interest)
+that lists community members and the parts of the system and community they are
+either expert on or have an interest in.
+
+### Assisted PR process
+
+The
+[process](https://github.com/kata-containers/community/wiki/Assisted-PR-process)
+to follow when a PR appears to have been abandoned.
 
 ### Auto Scaling
 
@@ -161,6 +178,11 @@ The [kernel](https://github.com/kata-containers/kata-containers/blob/main/docs/d
 
 ## H
 
+### Herders
+
+The community members who participate in the
+[issue and PR review rota](https://github.com/kata-containers/community/wiki/Review-Team-Rota).
+
 ### Hypervisor
 
 Program that creates and manages VM's.
@@ -275,6 +297,12 @@ These are summarised in the table here:
 
 See [root filesystem](#root-filesystem).
 
+### Rota
+
+- https://github.com/kata-containers/community/wiki/Review-Team-Rota#the-rota
+
+See also [herders](#herders).
+
 ### Runtime
 
 The program run by a container manager such as Docker or Containerd
@@ -323,15 +351,36 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md
 
+### Tracing
+
+See the [tracing
+document](https://github.com/kata-containers/kata-containers/blob/main/docs/tracing.md)
+for details of tracing Kata using OpenTelemetry.
+
+### Threat model
+
+See the [threat
+model](https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md)
+document.
+
 ## U
 
 ## V
+
+### Vendoring
+
+See the [vendoring document](https://github.com/kata-containers/community/blob/main/VENDORING.md).
 
 ### VM
 
 A Virtual Machine created by a [hypervisor](#hypervisor) that gives
 processes inside it the impression they are running on a real system
 (real hardware).
+
+### VMT
+
+The Vulnerability Disclosure Process.
+See the [Vulnerability Management Process](https://github.com/kata-containers/community/blob/main/VMT/VMT.md).
 
 ### Virtual Machine Monitor
 
