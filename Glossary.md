@@ -85,7 +85,7 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
 
-## CI
+### CI
 
 The Kata [Continuous Integration system](http://jenkins.katacontainers.io).
 
