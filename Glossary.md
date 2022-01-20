@@ -23,6 +23,11 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
 
+### Architecture
+
+See the
+[Kata Containers architecture document](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md).
+
 ### Auto Scaling
 
 A method used in cloud computing, whereby the amount of computational
@@ -39,13 +44,17 @@ farm.
 [Confidential Computing](#confidential-computing) or
 [Confidential Containers](#confidential-containers).
 
-### CH (or CLH)
+### CH
 
 Cloud Hypervisor.
 
 See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
+### CLH
+
+[Cloud Hypervisor](#ch).
 
 ### Confidential Computing
 
@@ -170,6 +179,11 @@ amount of memory, allowing more containers to be run.
 
 ## O
 
+### OCI
+
+The [Open Container Initiative](https://opencontainers.org) which
+creates standards for containers such as the [OCI runtime specification](https://github.com/opencontainers/runtime-spec).
+
 ### OCI bundle
 
 An [OCI](#oci) [bundle](https://github.com/opencontainers/runtime-spec/blob/main/bundle.md)
@@ -187,9 +201,13 @@ Kata Containers adheres to this standard when creating a container.
 
 ## P
 
+### Pod
+
+A group of one or more containers.
+
 ### Pod Containers
 
-A Group of one or more containers , with shared storage/network, and a
+A Group of one or more containers, with shared storage/network, and a
 specification for how to run the containers.
 
 ### Private Cloud
@@ -223,6 +241,11 @@ that is responsible for creating the container environment.
 See: Kata Containers runtime
 
 ## S
+
+### Sandbox
+
+An environment in which to run [pods](#pod). In Kata, a sandbox
+equates to the [VM](#vm).
 
 ### Serverless Containers
 
