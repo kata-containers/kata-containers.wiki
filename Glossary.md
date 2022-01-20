@@ -454,6 +454,14 @@ them.
 
 ## Q
 
+### QAT
+
+Intel [QuickAssist Technology (QAT)](https://www.intel.co.uk/content/www/uk/en/architecture-and-technology/intel-quick-assist-technology-overview.html) provides hardware acceleration for security (cryptography) and compression.
+
+See the
+[using QAT with Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/using-Intel-QAT-and-kata.md)
+document for further details.
+
 ### QEMU
 
 QEMU hypervisor.
@@ -501,6 +509,16 @@ An architecture in which code is executed on-demand. Serverless
 workloads are typically in the cloud, but on-premises serverless
 platforms exist, too.
 
+### SGX
+
+[Intel SGX](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html)
+is an Intel technology that isolates the [VM](#vm) workload from the
+VM environment it runs in.
+
+See the
+[using SXT and Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/using-Intel-SGX-and-kata.md)
+document for further details.
+
 ### shim v2
 
 An
@@ -530,6 +548,11 @@ See:
 - https://github.com/kata-containers/tests/tree/main/cmd/log-parser
 
 ## T
+
+### TDX
+
+[Intel Trust Domain Extensions (TDX)](https://software.intel.com/content/www/us/en/develop/articles/intel-trust-domain-extensions.html)
+isolates the [VM](#vm) from the VMM / [hypervisor](#hypervisor).
 
 ### Tests
 
