@@ -195,7 +195,7 @@ such as Docker _inside_ a [Kata Container](#kata-container).
 > https://github.com/kata-containers/kata-containers/issues/722 for
 > further details.
 
-## DNM
+### DNM
 
 [DNM or `do-not-merge`](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md#github-labels-and-keywords-that-block-prs)
 is the name of the label added to a PR to stop it from being merged.
