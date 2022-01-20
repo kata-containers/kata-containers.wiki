@@ -214,6 +214,13 @@ See:
 
 ## G
 
+### GPU passthrough
+
+For details of how to use a Graphics Processing Unit (GPU) inside a
+[Kata Container](#kata-container)
+("pass through" or "passthrough") see the
+[GPU passthrough documentation](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/GPU-passthrough-and-Kata.md).
+
 ### Guest
 
 The
