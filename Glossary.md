@@ -15,6 +15,11 @@
 
 ## A
 
+### Agent
+
+The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
+running inside the [VM](#vm) that manages the containers.
+
 ### ACRN
 
 ACRN hypervisor.
@@ -254,9 +259,16 @@ See:
 
 ## R
 
+### Root filesystem
+
+One of various filesystems used within the Kata Containers system.
+These are summarised in the table here:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#environments
+
 ### rootfs
 
-The [Root filesystem](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/background.md#root-filesystem) used to boot the [VM](#vm).
+See [root filesystem](#root-filesystem).
 
 ### Runtime
 
