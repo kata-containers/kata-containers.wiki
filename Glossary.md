@@ -323,16 +323,15 @@ lightweight virtual machines.
 
 ### Kata Containers runtime
 
-The program that creates a Kata Containers container. For Kata 2.x
+The program that creates a [Kata Container](#kata-container) . For Kata 2.x
 onwards, this program is called [`containerd-shim-kata-v2`](#containerd-shim-kata-v2).
 
-This binary is run by a shim v2 compatible container manager such as containerd.
+This binary is run by a [shim v2](#shim-v2) compatible [container
+manager](#container-manager) such as containerd.
 
-Not to be confused with the `kata-runtime` binary, which is the Kata
-Containers utility program.
-
-> **Note:** In Kata Containers 1.x, the `kata-runtime` binary was the
-> combined runtime and utility program.
+> **Note:**
+>
+> Do not confuse this with the [`kata-runtime`](#kata-runtime) binary.
 
 ### Kata data collection script
 
@@ -366,6 +365,15 @@ See also [metrics](#metrics).
 ### Kata runtime
 
 See [Kata Containers runtime].
+
+### `kata-runtime`
+
+The name of the [Kata Containers](#kata-containers) 2.x utility
+program, **not** the [Kata Containers runtime](#kata-containers-runtime).
+
+> **Note:** In Kata Containers 1.x, the `kata-runtime` binary was the
+> combined [runtime](#runtime) and utility program. For Kata 2.x, the
+> original binary name was retained for backwards compatibility.
 
 ### Kernel fragments
 
