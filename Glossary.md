@@ -131,6 +131,11 @@ Linux kernel such as:
 [containerd](https://github.com/containerd/containerd) is a
 [container manager](#container-manager) that can be used with Kata 1.x and Kata 2.x.
 
+### `containerd-shim-kata-v2`
+
+The name of the Kata 2.x [runtime](#runtime) that supports the [shim
+v2](#shim-v2) protocol.
+
 ### Container Manager
 
 A program that is designed to manage -- but not create -- containers.
@@ -242,6 +247,40 @@ Containers utility program.
 > **Note:** In Kata Containers 1.x, the `kata-runtime` binary was the
 > combined runtime and utility program.
 
+### Kata data collection script
+
+The
+[`kata-collect-data.sh`](https://github.com/kata-containers/kata-containers/blob/main/src/runtime/data/kata-collect-data.sh.in)
+is a script packaged along with the main Kata components. It can be
+run by users and administrators to gather information about a system
+experiencing issues. The output can be pasted directly into a GitHub
+issue to help the community understand the problem.
+
+### Kata deploy
+
+[`kata-deploy`](https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-deploy/README.md)
+is a tool that can be used to install Kata Containers in a cloud
+environment.
+
+### Kata manager
+
+[`kata-manager`](https://github.com/kata-containers/kata-containers/tree/main/utils)
+is a tool that can be used to install Kata Containers.
+
+### Kata monitor
+
+The
+[`kata-monitor`](https://github.com/kata-containers/kata-containers/blob/main/src/runtime/cmd/kata-monitor)
+is a daemon that is used to provide [metrics](#metrics) data about the
+system.
+
+### Kernel fragments
+
+A set of [Linux kernel configuration
+options](https://github.com/kata-containers/kata-containers/tree/main/tools/packaging/kernel/configs)
+and tooling designed to make building [guest kernels](#guest-kernel)
+easier.
+
 ## L
 
 ## M
@@ -281,7 +320,19 @@ defines a set of container related standards including the
 
 Kata Containers adheres to this standard when creating a container.
 
+### osbuilder
+
+A
+[tool](https://github.com/kata-containers/kata-containers/tree/main/tools/osbuilder)
+used to build [guest images](#guest-image).
+
 ## P
+
+### Packaging
+
+A set of
+[scripts and configuration files](https://github.com/kata-containers/kata-containers/tree/main/tools/packaging)
+used to generate binary packages of Kata in various formats.
 
 ### Pod
 
@@ -351,6 +402,13 @@ equates to the [VM](#vm).
 An architecture in which code is executed on-demand. Serverless
 workloads are typically in the cloud, but on-premises serverless
 platforms exist, too.
+
+### shim v2
+
+An
+[enhanced architecture](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#shim-v2-architecture)
+better suited to [VM](#vm) based hypervisors compared to the original
+[OCI](#oci) runtime specification.
 
 ### Stable branch
 
@@ -425,6 +483,14 @@ One of two YAML files that the project uses to track dependencies:
 - The [test specific versions database](https://github.com/kata-containers/tests/blob/main/versions.yaml).
 
 These files are used by the CI to ensure a reproducible test and build environment.
+
+### Virtcontainers
+
+[`virtcontainers`](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/virtcontainers)
+is a golang package that forms the core of the golang
+[runtime](#runtime). It is used to abstract away the complexity of
+handling different hypervisors, hardware architectures, container
+standards and networking models behind a simple API.
 
 ### VM
 
