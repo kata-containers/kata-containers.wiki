@@ -497,6 +497,11 @@ manipulation of [VM](#vm)'s. It is used by most of the Kata
 
 ## L
 
+### Limitations document
+
+See the
+[Kata Containers limitations document](https://github.com/kata-containers/kata-containers/blob/main/docs/Limitations.md).
+
 ### Long running container
 
 A [container](#container) that runs for more than the lifespan of a
