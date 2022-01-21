@@ -787,8 +787,8 @@ See:
 
 ### Tracing
 
-See the [tracing
-document](https://github.com/kata-containers/kata-containers/blob/main/docs/tracing.md)
+See the
+[tracing document](https://github.com/kata-containers/kata-containers/blob/main/docs/tracing.md)
 for details of tracing Kata using OpenTelemetry.
 
 ### Trace Forwarder
