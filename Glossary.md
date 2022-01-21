@@ -892,6 +892,10 @@ See the
 [VM Caching document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/what-is-vm-cache-and-how-do-I-use-it.md)
 for further details.
 
+### VM Factory
+
+See [VM caching](#vm-caching) and [VM templating](#vm-templating).
+
 ### VMT
 
 The Vulnerability Disclosure Process.
