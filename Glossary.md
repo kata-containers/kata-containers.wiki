@@ -141,6 +141,11 @@ that "redirect" to the
 
 [Cloud Hypervisor](#ch).
 
+### Code PR advice document
+
+See the
+[Kata Containers code PR advice document](https://github.com/kata-containers/kata-containers/blob/main/docs/code-pr-advice.md).
+
 ### Confidential Computing
 
 Protection of data in use by performing computation in a
