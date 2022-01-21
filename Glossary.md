@@ -768,7 +768,7 @@ It is a specification for a family of virtual devices. The purpose is that a gue
 ### Virtio-fs
 
 A shared file system protocol, used to allow the Kata [VM](#vm)'s
-access files on the host. Required a daemon to be running on the host.
+access files on the host. Required a daemon (`virtiofsd`) to be running on the host.
 
 Successor to [9pfs](#9pfs).
 
