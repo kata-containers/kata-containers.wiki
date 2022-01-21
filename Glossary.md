@@ -17,9 +17,12 @@
 
 ### 9pfs
 
-It is a shared file system protocol, it is used to allow the kata virtual machines access files on the host. This is not longer use by Kata.
-Today it is used [Virtiofs](#Virtiofs).
+A shared file system protocol, it is used to allow the Kata
+[VM](#vm)'s access files on the host. This is not longer use by Kata
+due to it's performance profile and issues supporting the POSIX
+standard (see [this issue](https://github.com/kata-containers/kata-containers/issues/3380#issuecomment-1010861004)).
 
+Kata now uses [Virtio-fs](#virtio-fs) by default.
 
 ## A
 
@@ -277,9 +280,8 @@ Program that creates and manages VM's.
 
 ### Hybrid VSOCK
 
-It is a [VSOCK](#VSOCK) implementation where the host side of the VSOCK it is a Unix socket. The host 
-does not need any VSOCK support. 
-
+It is a [VSOCK](#vsock) implementation where the host side of the VSOCK it is a Unix socket. The host 
+kernel does not need VSOCK support. 
 
 ## I
 
@@ -343,7 +345,7 @@ The [VM](#vm) based [container](#container) environment created by the
 
 Kata Containers is an open source project delivering increased
 container security and Workload isolation through an implementation of
-lightweight virtual machines.
+lightweight [VM](#vm)'s.
 
 ### Kata Containers runtime
 
@@ -601,7 +603,9 @@ See:
 
 ### TC
 
-Traffic control, is a set mechanisms to manage packets. Kata uses tc filter rules to redirect traffic from the container  network interface to a tap interface connected to the VM.
+Traffic control, is a set mechanisms to manage packets. Kata uses TC
+filter rules to redirect traffic from the container  network interface
+to a tap interface connected to the VM.
 
 ### TDX
 
@@ -669,11 +673,11 @@ standards and networking models behind a simple API.
 
 ### virtio
 
-It is a specification for a family of virtual devices. The purpose is that a guests can use efficient and standard devices with help of paravirtualization.
+It is a specification for a family of virtual devices. The purpose is that a guests can use efficient and standard devices with help of para virtualization.
 
-### Virtiofs
+### Virtio-fs
 
-It is a shared file system protocol, it is used to allow the kata virtual machines access files on the host. It is a successor to
+It is a shared file system protocol, it is used to allow the Kata [VM](#vm)'s access files on the host. It is a successor to
 [9pfs](#9pfs).
 
 ### Virtual Machine Monitor
@@ -701,7 +705,8 @@ See the [Vulnerability Management Process](https://github.com/kata-containers/co
 
 ### VSOCK
 
-It is a type of socket that allows communication between virtual machines and the host they are running on without need of network.
+It is a type of socket that allows communication between [VM](#vm)'s
+and the host they are running on without requiring a network.
 
 ### VT-x
 
