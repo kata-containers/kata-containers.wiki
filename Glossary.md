@@ -545,6 +545,11 @@ See:
 - The [metrics](https://github.com/kata-containers/tests/tree/main/metrics) documentation.
 - [Kata monitor](#kata-monitor).
 
+### Mini-OS
+
+The Mini-OS or _minimal operating system_ is an informal name for the
+[guest image](#guest-image).
+
 ## N
 
 ### NVDIMM
