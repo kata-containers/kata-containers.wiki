@@ -582,6 +582,10 @@ specification for how to run the containers.
 A computing model that offers a proprietary environment dedicated to a
 single business entity.
 
+### PR review guide
+
+See the [Kata containers PR review guide](https://github.com/kata-containers/community/blob/main/PR-Review-Guide.md).
+
 ### Public Cloud
 
 Computing services offered by third-party providers over the public
