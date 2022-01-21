@@ -888,6 +888,16 @@ processes inside it the impression they are running on a real system
 The Vulnerability Disclosure Process.
 See the [Vulnerability Management Process](https://github.com/kata-containers/community/blob/main/VMT/VMT.md).
 
+### VM Templating
+
+A performance feature that creates (or more strictly _clones_) a new
+[VM](#vm) to host a [container](#container) from an existing
+pre-created "template VM".
+
+See the
+[VM Templating document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/what-is-vm-templating-and-how-do-I-use-it.md)
+for further details.
+
 ### VSOCK
 
 It is a type of socket that allows communication between [VM](#vm)'s
