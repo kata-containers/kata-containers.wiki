@@ -885,7 +885,7 @@ processes inside it the impression they are running on a real system
 
 ### VM Caching
 
-A feature similar to [VM templating](#vm-templating) which boosts
+VMCache is a feature similar to [VM templating](#vm-templating) which boosts
 performance for certain use-cases.
 
 See the
