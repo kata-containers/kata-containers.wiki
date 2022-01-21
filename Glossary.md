@@ -60,6 +60,18 @@ The
 that lists community members and the parts of the system and community they are
 either expert on or have an interest in.
 
+### Assets
+
+The set of [Kata Containers](#kata-containers) packaged components
+including:
+
+- The [configuration file](#configuration-file).
+- The [guest assets](#guest-assets).
+- The [hypervisor](#hypervisor).
+- The [runtime](#runtime).
+- The [trace forwarder](#trace-forwarder).
+- The [utility program](#utility-program).
+
 ### Assisted PR process
 
 The
@@ -122,6 +134,16 @@ See:
 
 - https://github.com/confidential-containers
 
+
+### Configuration file
+
+[Kata Containers](#kata-containers) uses a TOML format
+[configuration file](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#configuration).
+
+> **Note:**
+>
+> **Multiple** configuration files are allowed: read the document
+> above closely for further details.
 
 ### Container
 
@@ -251,6 +273,11 @@ See also:
 
 - [guest image](#guest-image)
 - [guest kernel](#guest-kernel)
+
+### Guest assets
+
+The [guest kernel](#guest-kernel) and [guest image](#guest-image).
+
 
 ### Guest image
 
@@ -416,6 +443,11 @@ manipulation of [VM](#vm)'s. It is used by most of the Kata
 
 ## L
 
+### Long running container
+
+A [container](#container) that runs for more than the lifespan of a
+[short lived container](#short-lived-container).
+
 ## M
 
 ### Memory density
@@ -573,6 +605,20 @@ An
 better suited to [VM](#vm) based hypervisors compared to the original
 [OCI](#oci) runtime specification.
 
+### Short lived container
+
+A [container](#container) that only runs for a small amount of time.
+Although precise times cannot be given, this is generally accepted to
+mean a container whose lifespan is at most a few seconds.
+
+### Stale container
+
+A running [container](#container) that is not using the latest
+[assets](#assets). This can happen when a new Kata Containers
+installation is applied to the system. In this scenario, all running
+containers should be restarted to ensure they are using the latest
+assets.
+
 ### Stable branch
 
 See the [stable branch](https://github.com/kata-containers/kata-containers/blob/main/docs/Stable-Branch-Strategy.md)
@@ -646,6 +692,10 @@ A [tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/
 that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
 ## U
+
+### Utility program
+
+See [`kata-runtime`](#kata-runtime).
 
 ## V
 
