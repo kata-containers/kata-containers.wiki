@@ -42,6 +42,11 @@ See:
 The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
 running inside the [VM](#vm) that manages the containers.
 
+# Agent communication protocol
+
+A [ttRPC](#ttrpc) based protocol used between the
+[runtime](#runtime) and the [agent](#agent).
+
 ### `agent-ctl` tool
 
 The agent control tool is a
@@ -835,6 +840,12 @@ model:
 See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md
+
+### ttRPC
+
+Communications protocol similar to gRPC but lighter weight. ttRPC API's are
+designed by writing protocol buffer definitions. Used for the
+[agent communication protocol](#agent-communication-protocol).
 
 ### Tracing
 
