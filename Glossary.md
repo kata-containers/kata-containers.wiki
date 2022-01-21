@@ -883,6 +883,15 @@ A Virtual Machine created by a [hypervisor](#hypervisor) that gives
 processes inside it the impression they are running on a real system
 (real hardware).
 
+### VM Caching
+
+A feature similar to [VM templating](#vm-templating) which boosts
+performance for certain use-cases.
+
+See the
+[VM Caching document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/what-is-vm-cache-and-how-do-I-use-it.md)
+for further details.
+
 ### VMT
 
 The Vulnerability Disclosure Process.
