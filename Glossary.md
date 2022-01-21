@@ -286,6 +286,12 @@ See the issue below for further details:
 
 - https://github.com/kata-containers/kata-containers/issues/722
 
+### Documentation requirements
+
+See the
+[Kata Containers documentation requirements
+guide](https://github.com/kata-containers/kata-containers/blob/main/docs/Documentation-Requirements.md).
+
 ### Documentation review process
 
 See the
