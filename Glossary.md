@@ -113,6 +113,21 @@ The Kata [Continuous Integration system](http://jenkins.katacontainers.io).
 
 See [controlling the CI](#controlling-the-ci).
 
+### CI configuration files
+
+The [CI](#ci) configuration files are kept in their [own repository](https://github.com/kata-containers/ci).
+
+### CI scripts
+
+The set of shell scripts and configuration used to control the
+[CI](#ci).
+
+The [main
+repository](https://github.com/kata-containers/kata-containers)
+contains a small set of scripts in its [`ci/` directory](https://github.com/kata-containers/kata-containers/tree/main/ci)
+that "redirect" to the
+[real scripts in the tests repository](https://github.com/kata-containers/tests/tree/main/.ci).
+
 ### CLH
 
 [Cloud Hypervisor](#ch).
