@@ -630,6 +630,10 @@ user.
 
 See also [herders](#herders).
 
+### Rota process
+
+The [process](https://github.com/kata-containers/community/blob/main/Rota-Process.md) for the [rota](#rota).
+
 ### Runtime
 
 The program run by a [container manager](#container-manager) that is
