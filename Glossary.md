@@ -143,7 +143,7 @@ that "redirect" to the
 
 [Cloud Hypervisor](#cloud-hypervisor).
 
-# Cloud Hypervisor
+### Cloud Hypervisor
 
 A lightweight [hypervisor](#hypervisor) written in rust.
 
