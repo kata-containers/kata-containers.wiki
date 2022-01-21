@@ -783,6 +783,11 @@ that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
 ## U
 
+### Unit test advice document
+
+See the
+[Kata Containers unit test advice guide](https://github.com/kata-containers/kata-containers/blob/main/docs/Unit-Test-Advice.md).
+
 ### Utility program
 
 See [`kata-runtime`](#kata-runtime).
