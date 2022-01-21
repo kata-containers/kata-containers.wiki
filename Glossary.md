@@ -405,15 +405,15 @@ Refers to either:
 
   - [initrd](#initrd) based images.
 
-### initrd
-
-An initrd image is a initramfs based image containing a
-[rootfs](#rootfs).
-
 ### Infrastructure Architecture
 
 A structured and modern approach for supporting an organization and
 facilitating innovation within an enterprise.
+
+### initrd
+
+An initrd image is a initramfs based image containing a
+[rootfs](#rootfs).
 
 ### Installation
 
