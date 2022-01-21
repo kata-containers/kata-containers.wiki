@@ -622,6 +622,10 @@ See:
 
 ## R
 
+### Release process
+
+See the [Kata Containers release document](https://github.com/kata-containers/kata-containers/blob/main/docs/Release-Process.md).
+
 ### Root filesystem
 
 One of various filesystems used within the Kata Containers system.
