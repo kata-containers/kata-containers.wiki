@@ -227,6 +227,10 @@ A container is a virtual runtime environment that runs on top of a
 single operating system (OS) kernel and emulates an operating system
 rather than the underlying hardware.
 
+### Contributing guide
+
+See the [Kata Containers contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md). 
+
 ### Controlling the CI
 
 See this
