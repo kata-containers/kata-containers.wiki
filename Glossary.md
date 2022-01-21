@@ -968,6 +968,13 @@ from the host environment.
 
 ## W
 
+### Workload
+
+The program or application the user interacting with the
+[container manager](#container-manager) has requested to be run.
+
+See: https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#workload
+
 ## X
 
 ## Y
