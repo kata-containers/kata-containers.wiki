@@ -151,6 +151,10 @@ See:
 
 - https://github.com/confidential-containers
 
+> **Note:**
+>
+> Confidential Containers inverts the traditional Kata
+> [threat model](#threat-model).
 
 ### Configuration file
 
