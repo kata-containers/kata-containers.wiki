@@ -673,7 +673,8 @@ for further details.
 
 ### TAP
 
-> TODO
+A [TAP device](https://en.wikipedia.org/wiki/TUN/TAP) is a virtual
+Ethernet (Layer 2) device that is used to create a network bridge.
 
 ### TC
 
