@@ -111,6 +111,8 @@ See:
 
 The Kata [Continuous Integration system](http://jenkins.katacontainers.io).
 
+See [controlling the CI](#controlling-the-ci).
+
 ### CLH
 
 [Cloud Hypervisor](#ch).
