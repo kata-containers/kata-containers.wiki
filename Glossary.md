@@ -442,6 +442,12 @@ See the
 
 ## J
 
+### Jaeger
+
+[Jaeger](https://www.jaegertracing.io) is a distributed
+[OpenTelemetry](https://opentelemetry.io) tracing system compatible
+with Kata [tracing](#tracing).
+
 ## K
 
 ### Kata check
