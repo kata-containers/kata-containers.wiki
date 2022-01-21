@@ -362,6 +362,10 @@ The [kernel](https://github.com/kata-containers/kata-containers/blob/main/docs/d
 The community members who participate in the
 [issue and PR review rota](https://github.com/kata-containers/community/wiki/Review-Team-Rota).
 
+### How to documents
+
+See the [Kata Containers howto documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/how-to).
+
 ### Hypervisor
 
 Program that creates and manages VM's.
@@ -813,6 +817,10 @@ that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
 See the
 [Kata Containers unit test advice guide](https://github.com/kata-containers/kata-containers/blob/main/docs/Unit-Test-Advice.md).
+
+### Use cases
+
+See the [Kata Containers use case documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/use-cases).
 
 ### Utility program
 
