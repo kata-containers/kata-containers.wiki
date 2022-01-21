@@ -92,6 +92,10 @@ farm.
 
 ## B
 
+### Backporting guide
+
+See the [Kata Containers backport guide](https://github.com/kata-containers/community/blob/main/Backport-Guide.md).
+
 ### Bundle
 
 An [OCI](#oci)
