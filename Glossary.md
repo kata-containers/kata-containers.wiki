@@ -44,7 +44,8 @@ running inside the [VM](#vm) that manages the containers.
 
 # Agent communication protocol
 
-A [ttRPC](#ttrpc) based protocol used between the
+A [ttRPC](#ttrpc) based
+[protocol](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent-communications-protocol) used between the
 [runtime](#runtime) and the [agent](#agent).
 
 ### `agent-ctl` tool
