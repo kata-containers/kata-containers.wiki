@@ -280,6 +280,11 @@ For details of how to use a Graphics Processing Unit (GPU) inside a
 ("pass through" or "passthrough") see the
 [GPU passthrough documentation](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/GPU-passthrough-and-Kata.md).
 
+### `govmm`
+
+A golang [package](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/pkg/govmm)
+that simplifies working with the QEMU [hypervisor](#hypervisor).
+
 ### Guest
 
 The
