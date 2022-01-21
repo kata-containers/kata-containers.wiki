@@ -116,11 +116,7 @@ An [OCI](#oci)
 
 ### CH
 
-Cloud Hypervisor.
-
-See:
-
-- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+[Cloud Hypervisor](#cloud-hypervisor).
 
 ### CI
 
@@ -145,7 +141,16 @@ that "redirect" to the
 
 ### CLH
 
-[Cloud Hypervisor](#ch).
+[Cloud Hypervisor](#cloud-hypervisor).
+
+# Cloud Hypervisor
+
+A lightweight [hypervisor](#hypervisor) written in rust.
+
+See:
+
+- https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
+
 
 ### Code PR advice document
 
