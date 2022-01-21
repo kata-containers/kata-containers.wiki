@@ -662,6 +662,15 @@ See:
 
 - https://github.com/kata-containers/tests/tree/main/cmd/log-parser
 
+### SR-IOV
+
+Single Root I/O Virtualization (SR-IOV) enables splitting a physical device into virtual functions (VFs).
+Virtual functions enable direct passthrough to [VM](#vm)'s or [container](#container)s.
+
+See the
+[SR-IOV Kata documentation](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/using-SRIOV-and-kata.md)
+for further details.
+
 ## T
 
 ### TAP
