@@ -344,6 +344,11 @@ See also:
 
 The [guest kernel](#guest-kernel) and [guest image](#guest-image).
 
+### Guest hooks
+
+Similar to [OCI hooks](#oci-hooks) but not part of the [OCI](#oci)
+specification, guest hooks are run inside the
+[VM](#vm) by the [agent](#agent).
 
 ### Guest image
 
@@ -361,6 +366,10 @@ The [kernel](https://github.com/kata-containers/kata-containers/blob/main/docs/d
 
 The community members who participate in the
 [issue and PR review rota](https://github.com/kata-containers/community/wiki/Review-Team-Rota).
+
+### Hooks
+
+See [OCI hooks](#oci-hooks) and [guest hooks](#guest-hooks).
 
 ### How to documents
 
@@ -591,11 +600,27 @@ defines a set of container related standards including the
 
 Kata Containers adheres to this standard when creating a container.
 
+### OCI hooks
+
+An
+[optional set of binaries](https://github.com/opencontainers/runtime-spec/blob/main/config.md#posix-platform-hooks)
+that can be called at various parts of the
+[container](#container) lifecycle. These binaries are specified in the
+[OCI configuration file](#oci-configuration-file). These hooks run in
+the context of the host and are called by the [runtime](#runtime).
+
+See [guest hooks](#guest-hooks).
+
 ### OCI Runtime Specification
 
 This refers to the [OCI](#oci) designed [runtime
 specification](https://github.com/opencontainers/runtime-spec) used by
 [Kata Containers](#kata-containers).
+
+### OCI Specification
+
+Generally refers to the
+[OCI runtime specification](#oci-runtime-specification).
 
 ### osbuilder
 
