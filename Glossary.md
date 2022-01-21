@@ -254,6 +254,11 @@ for information on how to control the [CI](#ci).
 is a Linux kernel feature used by Kata that allows page cache and VM
 subsystems to be bypassed for improved performance.
 
+### Design documents
+
+See the
+[Kata Containers design documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/design)
+
 ### Developer guide
 
 See the
