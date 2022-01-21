@@ -588,6 +588,11 @@ These are summarised in the table here:
 
 See [root filesystem](#root-filesystem).
 
+### Rootless
+
+Refers to running a [hypervisor](#hypervisor) as a non-privileged
+user.
+
 ### Rota
 
 - https://github.com/kata-containers/community/wiki/Review-Team-Rota#the-rota
