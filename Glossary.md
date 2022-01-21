@@ -94,7 +94,8 @@ farm.
 
 ### Backporting guide
 
-See the [Kata Containers backport guide](https://github.com/kata-containers/community/blob/main/Backport-Guide.md).
+See the
+[Kata Containers backport guide](https://github.com/kata-containers/community/blob/main/Backport-Guide.md).
 
 ### Bundle
 
@@ -409,6 +410,11 @@ An initrd image is a initramfs based image containing a
 
 A structured and modern approach for supporting an organization and
 facilitating innovation within an enterprise.
+
+### Installation
+
+See the
+[Kata Containers installation documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/install).
 
 ## J
 
