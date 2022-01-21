@@ -281,6 +281,11 @@ See the issue below for further details:
 
 - https://github.com/kata-containers/kata-containers/issues/722
 
+### Documentation review process
+
+See the
+[Kata Containers documentation review process](https://github.com/kata-containers/community/blob/main/Documentation-Review-Process.md).
+
 ## E
 
 ## F
