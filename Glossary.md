@@ -767,8 +767,10 @@ It is a specification for a family of virtual devices. The purpose is that a gue
 
 ### Virtio-fs
 
-It is a shared file system protocol, it is used to allow the Kata [VM](#vm)'s access files on the host. It is a successor to
-[9pfs](#9pfs).
+A shared file system protocol, used to allow the Kata [VM](#vm)'s
+access files on the host. Required a daemon to be running on the host.
+
+Successor to [9pfs](#9pfs).
 
 ### Virtual Machine Monitor
 
