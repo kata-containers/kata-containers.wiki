@@ -869,18 +869,18 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/threat-model/threat-model.md
 
-### ttRPC
-
-Communications protocol similar to gRPC but lighter weight. ttRPC API's are
-designed by writing protocol buffer definitions. Used for the
-[agent communication protocol](#agent-communication-protocol).
-
 ### TOML
 
 Human and machine readable text
 [file format](https://en.wikipedia.org/wiki/TOML)
 used for the [Kata Containers](#kata-containers)
 [configuration file](#configuration-file).
+
+### ttRPC
+
+Communications protocol similar to gRPC but lighter weight. ttRPC API's are
+designed by writing protocol buffer definitions. Used for the
+[agent communication protocol](#agent-communication-protocol).
 
 ### Tracing
 
