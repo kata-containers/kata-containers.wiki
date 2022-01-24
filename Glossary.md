@@ -316,6 +316,11 @@ See the
 
 ## E
 
+### `emptyDir`
+
+A Kubernetes writable ephemeral storage volume shared between all
+[containers](#container) in a [pod](#pod).
+
 ## F
 
 ### Firecracker
