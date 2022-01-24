@@ -6,6 +6,8 @@
 > - More `virt*` features.
 > - Storage terms.
 
+---
+
 [0-9](#0-9) |
 [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) |
 [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) |
