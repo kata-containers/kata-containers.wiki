@@ -275,11 +275,20 @@ See this
 [document](https://github.com/kata-containers/community/wiki/Controlling-the-CI)
 for information on how to control the [CI](#ci).
 
+### CRI
+
+The Kubernetes
+[Container Runtime Interface](https://kubernetes.io/blog/2016/12/container-runtime-interface-cri-in-kubernetes)
+is a [standard](https://github.com/kubernetes/cri-api)
+or specification for [containers](#container) similar to
+the [OCI runtime specification](#oci-runtime-specification). However, unlike
+the [OCI](#oci) specification, CRI defines a plugin API rather than a set of
+command line options that a [runtime](#runtime) must provide.
+
 ### CRI-O
 
 [CRI-O](https://github.com/cri-o/cri-o) is an implementation of the
-[Kubernetes CRI (Container Runtime Interface)](https://github.com/kubernetes/cri-api)
-to enable using [OCI](#oci) compatible [runtimes](#runtime).
+[CRI](#cri) to enable using [OCI](#oci) compatible [runtimes](#runtime).
 
 ## D
 
@@ -692,9 +701,13 @@ See [guest hooks](#guest-hooks).
 
 ### OCI Runtime Specification
 
-This refers to the [OCI](#oci) designed [runtime
-specification](https://github.com/opencontainers/runtime-spec) used by
-[Kata Containers](#kata-containers).
+This refers to the [OCI](#oci) designed
+[runtime specification](https://github.com/opencontainers/runtime-spec)
+used by [Kata Containers](#kata-containers). The specification defines
+the command line options that an OCI runtime must provide, along with
+the expected behaviour for each option. It also defines the
+[OCI configuration file](#oci-configuration-file)
+format and the concept of a [bundle](#oci-bundle).
 
 ### OCI Specification
 
