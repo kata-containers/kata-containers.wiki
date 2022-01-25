@@ -417,6 +417,12 @@ The [kernel](https://github.com/kata-containers/kata-containers/blob/main/docs/d
 
 ## H
 
+### Help
+
+To get help see the
+[various ways you can get in contact](https://github.com/kata-containers/community/#join-us)
+with the community.
+
 ### Herders
 
 The community members who participate in the
