@@ -521,15 +521,6 @@ kernel checks), run the command in verbose mode:
 $ sudo kata-runtime check --verbose
 ```
 
-### Kata `env`
-
-The `kata-runtime env` command can by run by a user or
-administrator to provide details about the Kata environment the user is attempting to run
-[Kata Containers](#kata-containers) in.
-
-By default produces output in [TOML](#toml) format but can also
-generate output in JSON format.
-
 ### Kata configuration file
 
 [Kata Containers](#kata-containers) uses a [TOML](#toml) format
@@ -539,6 +530,15 @@ generate output in JSON format.
 >
 > **Multiple** configuration files are allowed: read the document
 > above closely for further details.
+
+### Kata `env`
+
+The `kata-runtime env` command can by run by a user or
+administrator to provide details about the Kata environment the user is attempting to run
+[Kata Containers](#kata-containers) in.
+
+By default produces output in [TOML](#toml) format but can also
+generate output in JSON format.
 
 ### Kata `exec`
 
