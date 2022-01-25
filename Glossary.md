@@ -1187,6 +1187,12 @@ See: https://github.com/kata-containers/kata-containers/blob/main/docs/design/ar
 
 ## X
 
+### `x86_64`
+
+Intel 64-bit hardware (chip) architecture. One of the platforms that
+[Kata Containers](#kata-containers)
+[operates on](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#platform-support).
+
 ## Y
 
 ### YAML
