@@ -201,13 +201,11 @@ See:
 
 ### Configuration file
 
-[Kata Containers](#kata-containers) uses a TOML format
-[configuration file](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#configuration).
+See
 
-> **Note:**
->
-> **Multiple** configuration files are allowed: read the document
-> above closely for further details.
+- [CI configuration files](#ci-configuration-files)
+- [Kata configuration file](#kata-configuration-file)
+- [OCI configuration file](#oci-configuration-file)
 
 ### Container
 
@@ -403,7 +401,9 @@ The [guest kernel](#guest-kernel) and [guest image](#guest-image).
 
 Similar to [OCI hooks](#oci-hooks) but not part of the [OCI](#oci)
 specification, guest hooks are run inside the
-[VM](#vm) by the [agent](#agent).
+[VM](#vm) by the [agent](#agent). Making use of guest hooks requires a
+custom [guest image](#guest-image) and enabling the guest hooks 
+[Kata configuration file](#kata-configuration-file) option.
 
 ### Guest image
 
@@ -529,6 +529,16 @@ administrator to provide details about the Kata environment the user is attempti
 
 By default produces output in [TOML](#toml) format but can also
 generate output in JSON format.
+
+### Kata configuration file
+
+[Kata Containers](#kata-containers) uses a [TOML](#toml) format
+[configuration file](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#configuration).
+
+> **Note:**
+>
+> **Multiple** configuration files are allowed: read the document
+> above closely for further details.
 
 ### Kata `exec`
 
