@@ -750,6 +750,11 @@ single business entity.
 
 See the [Kata containers PR review guide](https://github.com/kata-containers/community/blob/main/PR-Review-Guide.md).
 
+### PTAL
+
+"Please Take a Look". A common acronym used on GitHub PRs requesting
+someone to [review a PR](#pr-review-guide) or issue.
+
 ### Public Cloud
 
 Computing services offered by third-party providers over the public
