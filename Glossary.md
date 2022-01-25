@@ -662,6 +662,12 @@ manipulation of [VM](#vm)'s. It is used by most of the Kata
 See the
 [Kata Containers limitations document](https://github.com/kata-containers/kata-containers/blob/main/docs/Limitations.md).
 
+### Linux container
+
+A confined environment that makes use of the cgroups and namespaces
+[Linux kernel](https://www.kernel.org) features to isolate a
+[workload](#workload) from the surrounding environment.
+
 ### Long running container
 
 A [container](#container) that runs for more than the lifespan of a
