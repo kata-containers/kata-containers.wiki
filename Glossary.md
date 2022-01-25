@@ -219,16 +219,8 @@ See
 
 ### Container
 
-A "traditional" Linux container is a software defined and software enforced
-environment to provide isolation from the host environment. It makes
-use of the `cgroups(7)` and `namespaces(7)` features of the Linux kernel. A
-container may also include additional security layers provided by the
-Linux kernel such as:
-
-- `seccomp` (for system call filtering)
-- An LSM (Linux Security Module) to provide MAC (Mandatory Access Control):
-  - SELinux
-  - AppArmor
+See [Linux container](#linux-container) and
+[Kata Container](#kata-container).
 
 ### containerd
 
@@ -664,13 +656,19 @@ See the
 
 ### Linux container
 
-A confined environment that makes use of the cgroups and namespaces
-[Linux kernel](https://www.kernel.org) features to isolate a
+A "traditional" Linux container is a software defined and software
+enforced confined environment to provide isolation from the host
+environment. It makes use of the `cgroups(7)` and `namespaces(7)`
+features of the [Linux kernel](https://www.kernel.org) to isolate a
 [workload](#workload) from the surrounding environment.
 
-Such environments may also use additional layers of security such as
-[seccomp](#seccomp) and Linux Security Modules (LSM's) such as SELinux
-and AppArmor.
+A container may also include additional security layers provided by the
+Linux kernel such as:
+
+- [seccomp](#seccomp)
+- An LSM (Linux Security Module) to provide MAC (Mandatory Access Control) such as:
+  - SELinux
+  - AppArmor
 
 ### Long running container
 
