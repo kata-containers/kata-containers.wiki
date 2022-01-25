@@ -531,25 +531,6 @@ $ sudo kata-runtime check --verbose
 > **Multiple** configuration files are allowed: read the document
 > above closely for further details.
 
-### Kata `env`
-
-The `kata-runtime env` command can by run by a user or
-administrator to provide details about the Kata environment the user is attempting to run
-[Kata Containers](#kata-containers) in.
-
-By default produces output in [TOML](#toml) format but can also
-generate output in JSON format.
-
-### Kata `exec`
-
-The
-[`kata-runtime exec` command](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#exec-command)
-allows an administrator to enter the
-[VM root environment](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#environments)
-where the [agent](#agent) is running.
-
-See the [developer guide](#developer-guide) for further details.
-
 ### Kata Container
 
 The [VM](#vm) based [container](#container) environment created by the
@@ -587,6 +568,25 @@ issue to help the community understand the problem.
 [`kata-deploy`](https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-deploy/README.md)
 is a tool that can be used to install Kata Containers in a cloud
 environment.
+
+### Kata `env`
+
+The `kata-runtime env` command can by run by a user or
+administrator to provide details about the Kata environment the user is attempting to run
+[Kata Containers](#kata-containers) in.
+
+By default produces output in [TOML](#toml) format but can also
+generate output in JSON format.
+
+### Kata `exec`
+
+The
+[`kata-runtime exec` command](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#exec-command)
+allows an administrator to enter the
+[VM root environment](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#environments)
+where the [agent](#agent) is running.
+
+See the [developer guide](#developer-guide) for further details.
 
 ### Kata manager
 
