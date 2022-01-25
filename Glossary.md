@@ -997,6 +997,12 @@ the host network namespace by placing one end of the VETH pair in the
 container network namespace while the other end would be placed in the
 host network namespace.
 
+### VFIO
+
+["Virtual Function I/O"](https://www.kernel.org/doc/Documentation/vfio.txt)
+is a Linux kernel framework which allows host devices to be "shared"
+into a [VM](#vm) ("device assignment").
+
 ### Virtcontainers
 
 [`virtcontainers`](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/virtcontainers)
