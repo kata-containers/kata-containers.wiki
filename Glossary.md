@@ -29,6 +29,12 @@ Kata now uses [Virtio-fs](#virtio-fs) by default.
 
 ## A
 
+### AARCH64
+
+64-bit ARM hardware (chip) architecture. Informally knows as "ARM 64". One of the platforms that
+[Kata Containers](#kata-containers)
+[operates on](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#platform-support).
+
 ### AC
 
 The [Architecture Committee](https://github.com/kata-containers/community/#architecture-committee).
@@ -813,6 +819,12 @@ A group of one or more containers.
 A Group of one or more containers, with shared storage/network, and a
 specification for how to run the containers.
 
+### PPC64le
+
+64-bit IBM PowerPC hardware (chip) architecture. One of the platforms that
+[Kata Containers](#kata-containers)
+[operates on](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#platform-support).
+
 ### Private Cloud
 
 A computing model that offers a proprietary environment dedicated to a
@@ -891,6 +903,12 @@ responsible for creating the container environment.
 See: [Kata Containers runtime](#kata-containers-runtime).
 
 ## S
+
+### s390x
+
+Refers to "Linux on IBM Z". 64-bit IBM System/390 hardware (chip) architecture. One of the platforms that
+[Kata Containers](#kata-containers)
+[operates on](https://github.com/kata-containers/kata-containers/tree/main/src/runtime#platform-support).
 
 ### Sandbox
 
