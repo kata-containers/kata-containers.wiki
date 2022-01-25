@@ -273,6 +273,10 @@ See this
 [document](https://github.com/kata-containers/community/wiki/Controlling-the-CI)
 for information on how to control the [CI](#ci).
 
+### CRI-O
+
+CRI-O is an implementation of the Kubernetes CRI (Container Runtime Interface) to enable using OCI (Open Container Initiative) compatible runtimes.
+
 ## D
 
 ### DAX
