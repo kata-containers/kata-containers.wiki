@@ -114,6 +114,10 @@ An [OCI](#oci)
 
 ## C
 
+### Calico
+
+Calico is a CNI network plugin.
+
 ### CC
 
 [Confidential Computing](#confidential-computing) or
@@ -156,6 +160,13 @@ See:
 
 - https://github.com/kata-containers/kata-containers/blob/main/docs/hypervisors.md.
 
+### CNM
+
+CNM stands for Container Network Model. It is the container networking model that Docker uses.
+
+### CNI
+
+CNI stands for Container Network Interface. It is a networking standard used by Kubernetes for its network plugins.
 
 ### Code PR advice document
 
