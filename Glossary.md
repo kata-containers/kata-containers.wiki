@@ -298,6 +298,13 @@ command line options that a [runtime](#runtime) must provide.
 is a Linux kernel feature used by Kata that allows page cache and VM
 subsystems to be bypassed for improved performance.
 
+### Debug console
+
+Enabling the
+[debug console](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md#simple-debug-console-setup)
+allows an administrator to enter the [VM](#vm) environment using the
+[Kata `env`](#kata-env) command.
+
 ### Design documents
 
 See the
@@ -515,6 +522,16 @@ administrator to provide details about the Kata environment the user is attempti
 
 By default produces output in [TOML](#toml) format but can also
 generate output in JSON format.
+
+### Kata `exec`
+
+The
+[`kata-runtime exec` command](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#exec-command)
+allows an administrator to enter the
+[VM root environment](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture#environments)
+where the [agent](#agent) is running.
+
+See the [developer guide](#developer-guide) for further details.
 
 ### Kata Container
 
