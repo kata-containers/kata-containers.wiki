@@ -597,6 +597,11 @@ manipulation of [VM](#vm)'s. It is used by most of the Kata
 
 ## L
 
+### LGTM
+
+"Looks Good to Me". A common acronym signaling approval for a
+[PR](#pr-review-guide).
+
 ### Limitations document
 
 See the
@@ -752,8 +757,8 @@ See the [Kata containers PR review guide](https://github.com/kata-containers/com
 
 ### PTAL
 
-"Please Take a Look". A common acronym used on GitHub PRs requesting
-someone to [review a PR](#pr-review-guide) or issue.
+"Please Take a Look". A common acronym requesting someone to [review a
+PR](#pr-review-guide) or issue.
 
 ### Public Cloud
 
