@@ -668,6 +668,10 @@ A confined environment that makes use of the cgroups and namespaces
 [Linux kernel](https://www.kernel.org) features to isolate a
 [workload](#workload) from the surrounding environment.
 
+Such environments may also use additional layers of security such as
+[seccomp](#seccomp) and Linux Security Modules (LSM's) such as SELinux
+and AppArmor.
+
 ### Long running container
 
 A [container](#container) that runs for more than the lifespan of a
@@ -894,6 +898,13 @@ See: [Kata Containers runtime](#kata-containers-runtime).
 
 An environment in which to run [pods](#pod). In Kata, a sandbox
 equates to the [VM](#vm).
+
+### seccomp
+
+System call filtering. The [agent](#agent) is able to disable
+specified system calls if these are specified in the [OCI
+configuration file](#oci-configuration-file) **and** the guest seccomp
+[Kata configuration file](#kata-configuration-file) option is enabled.
 
 ### Serverless Containers
 
