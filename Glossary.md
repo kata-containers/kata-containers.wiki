@@ -514,6 +514,13 @@ administrator to determine if the environment is suitable to run
 [Kata Containers](#kata-containers). It can also be used to check for
 newer versions of [Kata Containers](#kata-containers).
 
+To see details of the checks performed (which include CPU, device and
+kernel checks), run the command in verbose mode:
+
+```bash
+$ sudo kata-runtime check --verbose
+```
+
 ### Kata `env`
 
 The `kata-runtime env` command can by run by a user or
