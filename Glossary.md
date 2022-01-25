@@ -928,6 +928,14 @@ dependencies:
 
 These files are used by the CI to ensure a reproducible test and build environment.
 
+### veth
+
+A veth device is a virtual ethernet device. Packets transmitted on one end of the veth pair are immediately
+ delivered to the other end. In the container ecosystem, a network plugin creates a veth
+device to act as a tunnel between the network namespace created for a container and the host network namespace
+by placing one end of the veth pair in the container network namespace while the other end would be placed
+in the host network namespace.
+
 ### Virtcontainers
 
 [`virtcontainers`](https://github.com/kata-containers/kata-containers/tree/main/src/runtime/virtcontainers)
