@@ -129,13 +129,18 @@ Calico is a [CNI](#cni) network plugin.
 
 ### CI
 
-The Kata [Continuous Integration system](http://jenkins.katacontainers.io).
+Kata currently use a [Jenkins Continuous Integration system](http://jenkins.katacontainers.io). The sources for this system are stored in the [CI repository](#ci-repository).
 
 See [controlling the CI](#controlling-the-ci).
 
 ### CI configuration files
 
 The [CI](#ci) configuration files are kept in their [own repository](https://github.com/kata-containers/ci).
+
+### CI repository
+
+The [repository](https://github.com/kata-containers/ci)
+used to store the configuration for the [CI](#ci).
 
 ### CI scripts
 
