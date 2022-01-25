@@ -46,7 +46,7 @@ See:
 The [process](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent)
 running inside the [VM](#vm) that manages the containers.
 
-# Agent communication protocol
+### Agent communication protocol
 
 A [ttRPC](#ttrpc) based
 [protocol](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#agent-communications-protocol) used between the
@@ -464,11 +464,12 @@ An initrd image is a initramfs based image containing a
 See the
 [Kata Containers installation documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/install).
 
-### ipvlan
+### IPVLAN
 
-ipvlan is a driver for a virtual network device that can be used in container environment
- to access the host network. ipvlan exposes a single MAC address to the external network 
-regardless the number of ipvlan device created inside the host network. 
+IPVLAN is a driver for a virtual network device that can be used in
+container environment to access the host network. IPVLAN exposes a
+single MAC address to the external network regardless the number of
+IPVLAN device created inside the host network. 
 
 ## J
 
@@ -595,13 +596,21 @@ A [container](#container) that runs for more than the lifespan of a
 
 ## M
 
-### macvlan
+### MACVLAN
 
-macvlan is a Linux network device driver. Macvlan allows a single physical interface to have multiple mac and ip addresses using macvlan sub-interfaces.
+MACVLAN is a Linux network device driver. MACVLAN allows a single
+physical interface to have multiple mac and IP addresses using MACVLAN
+sub-interfaces.
 
-### macvtap
+### MACVTAP
 
-macvtap is a Linux network device driver meant to simplify virtualized bridged networking. It replaces the combination of the tun/tap and bridge drivers with a single module based on the macvlan device driver. A macvtap endpoint is a character device that largely follows the tun/tap ioctl interface and can be used directly by kvm/qemu and other hypervisors that support the tun/tap interface.
+MACVTAP is a Linux network device driver meant to simplify virtualized
+bridged networking. It replaces the combination of the TUN/TAP and
+bridge drivers with a single module based on the [MACVLAN](#macvlan) device
+driver. A MACVTAP endpoint is a character device that largely follows
+the TUN/TAP ioctl interface and can be used directly by
+KVM/[QEMU](#qemu) and other [hypervisors](#hypervisor) that support
+the TUN/TAP interface.
 
 ### Memory density
 
@@ -961,13 +970,15 @@ dependencies:
 
 These files are used by the CI to ensure a reproducible test and build environment.
 
-### veth
+### VETH
 
-A veth device is a virtual ethernet device. Packets transmitted on one end of the veth pair are immediately
- delivered to the other end. In the container ecosystem, a network plugin creates a veth
-device to act as a tunnel between the network namespace created for a container and the host network namespace
-by placing one end of the veth pair in the container network namespace while the other end would be placed
-in the host network namespace.
+A VETH device is a virtual ethernet device. Packets transmitted on one
+end of the VETH pair are immediately delivered to the other end. In
+the container ecosystem, a network plugin creates a VETH device to act
+as a tunnel between the network namespace created for a container and
+the host network namespace by placing one end of the VETH pair in the
+container network namespace while the other end would be placed in the
+host network namespace.
 
 ### Virtcontainers
 
