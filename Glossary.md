@@ -507,7 +507,7 @@ with Kata [tracing](#tracing).
 
 ## K
 
-### Kata check
+### Kata `check`
 
 The `kata-runtime check` command can by run by a user or
 administrator to determine if the environment is suitable to run
