@@ -116,7 +116,7 @@ An [OCI](#oci)
 
 ### Calico
 
-Calico is a CNI network plugin.
+Calico is a [CNI](#cni) network plugin.
 
 ### CC
 
@@ -166,7 +166,8 @@ CNM stands for Container Network Model. It is the container networking model tha
 
 ### CNI
 
-CNI stands for Container Network Interface. It is a networking standard used by Kubernetes for its network plugins.
+CNI stands for [Container Network Interface](https://github.com/containernetworking/cni).
+It is a networking standard used by Kubernetes for its network plugins.
 
 ### Code PR advice document
 
