@@ -464,6 +464,12 @@ An initrd image is a initramfs based image containing a
 See the
 [Kata Containers installation documentation](https://github.com/kata-containers/kata-containers/tree/main/docs/install).
 
+### ipvlan
+
+ipvlan is a driver for a virtual network device that can be used in container environment
+ to access the host network. ipvlan exposes a single MAC address to the external network 
+regardless the number of ipvlan device created inside the host network. 
+
 ## J
 
 ### JSON
@@ -588,6 +594,14 @@ A [container](#container) that runs for more than the lifespan of a
 [short lived container](#short-lived-container).
 
 ## M
+
+### macvlan
+
+macvlan is a Linux network device driver. Macvlan allows a single physical interface to have multiple mac and ip addresses using macvlan sub-interfaces.
+
+### macvtap
+
+macvtap is a Linux network device driver meant to simplify virtualized bridged networking. It replaces the combination of the tun/tap and bridge drivers with a single module based on the macvlan device driver. A macvtap endpoint is a character device that largely follows the tun/tap ioctl interface and can be used directly by kvm/qemu and other hypervisors that support the tun/tap interface.
 
 ### Memory density
 
@@ -808,6 +822,10 @@ better suited to [VM](#vm) based hypervisors compared to the original
 A [container](#container) that only runs for a small amount of time.
 Although precise times cannot be given, this is generally accepted to
 mean a container whose lifespan is at most a few seconds.
+
+### sidecar
+
+A sidecar is a separate container that runs alongside an application container in a Kubernetes pod – a helper application of sorts. 
 
 ### Stale container
 
