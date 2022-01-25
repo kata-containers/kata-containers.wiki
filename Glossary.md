@@ -558,6 +558,11 @@ Kata Containers is an open source project delivering increased
 container security and Workload isolation through an implementation of
 lightweight [VM](#vm)'s.
 
+### Kata Containers repository
+
+The [repository](https://github.com/kata-containers/kata-containers)
+storing the code for [Kata Containers](#kata-containers).
+
 ### Kata Containers runtime
 
 The program that creates a [Kata Container](#kata-container) . For Kata 2.x
@@ -679,6 +684,10 @@ driver. A MACVTAP endpoint is a character device that largely follows
 the TUN/TAP ioctl interface and can be used directly by
 KVM/[QEMU](#qemu) and other [hypervisors](#hypervisor) that support
 the TUN/TAP interface.
+
+### Main repository
+
+See the [Kata Containers repository](#kata-containers-repository).
 
 ### Memory density
 
@@ -973,7 +982,7 @@ isolates the [VM](#vm) from the VMM / [hypervisor](#hypervisor).
 
 The [repository](https://github.com/kata-containers/tests)
 used to store all tests apart from unit tests which are
-stored in the main repository.
+stored in the [main repository](#main-repository).
 
 ### Threat model
 
