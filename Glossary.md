@@ -277,7 +277,9 @@ for information on how to control the [CI](#ci).
 
 ### CRI-O
 
-CRI-O is an implementation of the Kubernetes CRI (Container Runtime Interface) to enable using OCI (Open Container Initiative) compatible runtimes.
+[CRI-O](https://github.com/cri-o/cri-o) is an implementation of the
+[Kubernetes CRI (Container Runtime Interface)](https://github.com/kubernetes/cri-api)
+to enable using [OCI](#oci) compatible [runtimes](#runtime).
 
 ## D
 
@@ -471,7 +473,7 @@ See the
 IPVLAN is a driver for a virtual network device that can be used in
 container environment to access the host network. IPVLAN exposes a
 single MAC address to the external network regardless the number of
-IPVLAN device created inside the host network. 
+IPVLAN device created inside the host network.
 
 ## J
 
