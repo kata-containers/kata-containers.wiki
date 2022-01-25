@@ -170,6 +170,11 @@ It is the container networking model that Docker uses.
 CNI stands for [Container Network Interface](https://github.com/containernetworking/cni).
 It is a networking standard used by Kubernetes for its network plugins.
 
+### Community
+
+See [help](#help) and the
+[community repository](https://github.com/kata-containers/community).
+
 ### Code PR advice document
 
 See the
