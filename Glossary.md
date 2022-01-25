@@ -902,9 +902,14 @@ equates to the [VM](#vm).
 ### seccomp
 
 System call filtering. The [agent](#agent) is able to disable
-specified system calls if these are specified in the [OCI
-configuration file](#oci-configuration-file) **and** the guest seccomp
+specified system calls if these are specified in the
+[OCI configuration file](#oci-configuration-file) **and** the guest seccomp
 [Kata configuration file](#kata-configuration-file) option is enabled.
+
+See the
+[Linux specific configuration](https://github.com/opencontainers/runtime-spec/blob/main/config-linux.md#seccomp)
+part of the [OCI runtime specification](#oci-runtime-specification)
+for further details.
 
 ### Serverless Containers
 
