@@ -69,6 +69,14 @@ used to interact with the [agent](#agent).
 An [annotation](https://github.com/opencontainers/runtime-spec/blob/main/config.md#annotations)
 refers to a key/value attribute of the [OCI runtime specification](#oci-runtime-specification). It allows [container managers](#container-manager) to pass arbitrary data to the [runtime](#runtime) as part of the [OCI configuration file](#oci-configuration-file).
 
+The names of annotations are "namespaced" using a reverse domain
+notation. All [Kata Containers](#kata-containers) annotations are
+prefixed by `io.katacontainers.` which represents the [website](#website).
+
+See
+[this document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-set-sandbox-config-kata.md#restricted-annotations)
+for details of the available Kata annotations.
+
 ### Architecture
 
 See the
