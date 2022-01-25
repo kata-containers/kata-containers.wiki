@@ -162,7 +162,8 @@ See:
 
 ### CNM
 
-CNM stands for Container Network Model. It is the container networking model that Docker uses.
+CNM stands for [Container Network Model](https://github.com/moby/libnetwork/blob/master/docs/design.md).
+It is the container networking model that Docker uses.
 
 ### CNI
 
