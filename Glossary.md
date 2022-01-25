@@ -74,7 +74,7 @@ notation. All [Kata Containers](#kata-containers) annotations are
 prefixed by `io.katacontainers.` which represents the [website](#website).
 
 See
-[this document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-set-sandbox-config-kata.md#restricted-annotations)
+[this document](https://github.com/kata-containers/kata-containers/blob/main/docs/how-to/how-to-set-sandbox-config-kata.md)
 for details of the available Kata annotations.
 
 ### Architecture
