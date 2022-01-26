@@ -210,13 +210,13 @@ See [Confidential Containers](#confidential-containers).
 
 ### Confidential Containers
 
-Open source project working to enable cloud native confidential
+An [Open source project](https://github.com/confidential-containers)
+working to enable cloud native confidential
 computing by leveraging Trusted Execution Environments to protect
 containers and data.
 
-See:
-
-- https://github.com/confidential-containers
+See also the
+[Confidential Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
 
 > **Note:**
 >
