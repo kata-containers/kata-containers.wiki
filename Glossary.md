@@ -656,6 +656,8 @@ the Linux kernel module that provides an API for the creation and
 manipulation of [VM](#vm)'s. It is used by most of the Kata
 [hypervisors](#hypervisor).
 
+On Intel [`x86_64`](#x86_64) systems, KVM makes use of [VT-x](#vt-x).
+
 ## L
 
 ### LGTM
