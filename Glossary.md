@@ -216,7 +216,7 @@ computing by leveraging Trusted Execution Environments to protect
 containers and data.
 
 See also the
-[Confidential Containers Glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary).
+[Confidential Containers Glossary](https://github.com/confidential-containers/documentation/wiki/Glossary).
 
 > **Note:**
 >
