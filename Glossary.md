@@ -954,7 +954,7 @@ platforms exist, too.
 
 ### SGX
 
-[Intel SGX](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html)
+[Intel Software Guard Extensions (SGX)](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html)
 is an Intel technology that isolates the [VM](#vm) workload from the
 VM environment it runs in.
 
