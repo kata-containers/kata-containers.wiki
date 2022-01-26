@@ -631,7 +631,7 @@ See also [metrics](#metrics).
 
 ### Kata runtime
 
-See [Kata Containers runtime].
+See [Kata Containers runtime](#kata-containers-runtime).
 
 ### `kata-runtime`
 
