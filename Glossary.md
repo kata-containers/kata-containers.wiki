@@ -746,6 +746,10 @@ Creating a [VM](#vm) inside an existing VM.
 
 See: [DinD](#dind).
 
+### NUMA
+
+Non-Uniform Memory Access.
+
 ### NVDIMM
 
 Non-Volatile Dual In-line Memory Module device. See [DAX](#dax).
