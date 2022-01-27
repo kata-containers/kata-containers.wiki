@@ -386,11 +386,11 @@ See:
 
 ## G
 
-## GH
+### GH
 
 [GitHub](https://github.com)!
 
-## GHA
+### GHA
 
 [GitHub Actions](https://github.com/features/actions). Declarative (YAML) based
 [CI](#ci) system that is triggered automatically by YAML files in the
