@@ -386,6 +386,16 @@ See:
 
 ## G
 
+## GH
+
+[GitHub](https://github.com)!
+
+## GHA
+
+[GitHub Actions](https://github.com/features/actions). Declarative (YAML) based
+[CI](#ci) system that is triggered automatically by YAML files in the
+`.github/workflows/` directory of a Git repository.
+
 ### GPU passthrough
 
 For details of how to use a Graphics Processing Unit (GPU) inside a
