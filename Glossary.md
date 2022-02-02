@@ -1092,6 +1092,10 @@ for details of tracing Kata using OpenTelemetry.
 A [tool](https://github.com/kata-containers/kata-containers/tree/main/src/tools/trace-forwarder)
 that must be run to obtain [trace](#tracing) details from the [agent](#agent).
 
+### Trust boundary
+
+A point where data changes its level of trust.
+
 ## U
 
 ### Unit test advice document
