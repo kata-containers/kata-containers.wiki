@@ -374,6 +374,21 @@ See the
 A Kubernetes writable ephemeral storage volume shared between all
 [containers](#container) in a [pod](#pod).
 
+### Enclave
+
+A private encrypted memory region which forms part of the host's RAM
+and which is used by [SAX](#sgx).
+
+The only processes that can read or write the memory in an unencrypted
+form in the enclave are those processes inside the enclave. This
+means that even higher privileged users and the O/S itself are unable
+to do so.
+
+### EPC
+
+[Enclave](#enclave) Page Cache. A block of host RAM dedicated to
+[SGX](#sgx) Enclaves.
+
 ## F
 
 ### Firecracker
@@ -965,8 +980,12 @@ platforms exist, too.
 ### SGX
 
 [Intel Software Guard Extensions (SGX)](https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html)
-is an Intel technology that isolates the [VM](#vm) workload from the
-VM environment it runs in.
+is an Intel technology that, in the context of Kata Containers, allows
+the container workload access to the SGX [enclave](#enclave), which
+can allow the workload to operate on confidential data not accessible
+to the [hypervisor](#hypervisor) or the host. This is achieved by
+making the [EPC](#epc) accessible inside the [container](#container)
+environment.
 
 See the
 [using SXT and Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/use-cases/using-Intel-SGX-and-kata.md)
