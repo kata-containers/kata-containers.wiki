@@ -27,9 +27,9 @@ This page provides information on Kata Containers
 
 | Image type | init | Boot speed | Image Size | [osbuilder] rootfs creation | [osbuilder] image creation | Packaged asset name | Config option | Notes |
 |-|-|-|-|-|-|-|-|-|
-| rootfs | systemd | good | small | `make rootfs AGENT_INIT=no` | `make image` | `image=` | `kata-containers.img` | Flexible as easy to customise. |
-| rootfs | agent | faster | small | `make rootfs AGENT_INIT=yes` | `make image` | `image=` | n/a | No advantage over using `initrd=`. |
-| initrd | agent | fastest | smallest | `make rootfs AGENT_INIT=yes` | `make initrd` | `initrd=` | `kata-containers-initrd.img` | Not flexible - users cannot just add an extra service to a custom image. All extra functionality needs to be provided by the agent (potentially "re-inventing the wheel"). |
+| rootfs | systemd | good | small | `make rootfs AGENT_INIT=no` | `make image` | `kata-containers.img` | `image=` | Flexible as easy to customise. |
+| rootfs | agent | faster | small | `make rootfs AGENT_INIT=yes` | `make image` | n/a | `image=` | No advantage over using `initrd=`. |
+| initrd | agent | fastest | smallest | `make rootfs AGENT_INIT=yes` | `make initrd` | `kata-containers-initrd.img` | `initrd=` | Not flexible - users cannot just add an extra service to a custom image. All extra functionality needs to be provided by the agent (potentially "re-inventing the wheel"). |
 | initrd | systemd | n/a | n/a | `make rootfs AGENT_INIT=no` | `make initrd` | n/a | n/a | No advantage over using `image=`. |
 
 ## Specific features
